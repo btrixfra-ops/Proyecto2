@@ -1,5 +1,10 @@
-$color-principal: red;
+$color-principal: #f5f7fa;
 
 body {
     background: $color-principal;
 }
+
+@import "base/variables";
+@import "base/mixins";
+@import "componentes/category";
+@import "componentes/productos";

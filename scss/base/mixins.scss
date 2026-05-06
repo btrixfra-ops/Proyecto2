@@ -1,0 +1,10 @@
+@mixin card {
+    border-radius: $radius;
+    transition: $transition;
+    box-shadow: $shadow-soft;
+}
+
+@mixin hover-lift {
+    transform: translateY(-5px);
+    box-shadow: $shadow-hover;
+}
