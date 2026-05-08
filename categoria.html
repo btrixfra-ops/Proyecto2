@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muebles Premium</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header-section">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-light bg-transparent">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+
+
+          <div class="logo-text">
+            <span class="red">TECH</span>
+            <span class="gray">COMPANY</span>
+          </div>
+        </a>
+
+        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarMenu">
+          <ul class="navbar-nav gap-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+            <li class="nav-item"><a class="nav-link" href="quienesSomos.html">QUIÉNES SOMOS</a></li>
+            <li class="nav-item"><a class="nav-link" href="categoria.html">NUESTROS PRODUCTOS</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">CONTÁCTANOS</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- =========================GALERIA ========================= -->
+
+  <section class="gallery-section py-5">
+
+    <div class="container">
+
+      <!-- TITULO -->
+      <div class="text-center mb-5">
+
+        <h2 class="gallery-title">
+          Nuestra Colección de Sillas
+        </h2>
+
+        <p class="gallery-subtitle">
+          Diseño, ergonomía y estilo para cada espacio.
+        </p>
+
+      </div>
+
+      <!-- FILTROS -->
+      <div class="filter-container mb-5">
+
+        <button class="filter-btn active" data-filter="todos">
+          Todos
+        </button>
+
+        <button class="filter-btn" data-filter="bar">
+          Bar
+        </button>
+
+        <button class="filter-btn" data-filter="restaurante">
+          Restaurante
+        </button>
+
+        <button class="filter-btn" data-filter="oficina">
+          Oficina
+        </button>
+
+        <button class="filter-btn" data-filter="escolar">
+          Escolar
+        </button>
+
+      </div>
+
+      <!-- GRID -->
+      <div class="row g-4" id="gallery-grid">
+
+        <!-- =========================
+      BAR
+      ========================= -->
+
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item bar mb-4">
+
+          <article class="chair-card">
+
+            <!-- IMAGEN -->
+            <div class="img-wrapper">
+
+              <img src="img/bar/silla para bar1.jpg" alt="Silla Bar 01" class="gallery-img">
+
+              <!-- OVERLAY -->
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/bar/silla para bar1.jpg">
+
+                  <a href="img/bar/silla para bar1.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <!-- CONTENIDO -->
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Bar
+              </span>
+
+              <h5 class="card-title">
+                Modelo Bar 01
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+
+        <!-- =========================
+      BAR 02
+      ========================= -->
+
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item bar mb-4">
+
+          <article class="chair-card">
+
+            <div class="img-wrapper">
+
+              <img src="img/bar/silla para bar2.jpg" alt="Silla Bar 02" class="gallery-img">
+
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/bar/silla para bar2.jpg">
+
+                  <a href="img/bar/silla para bar2.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Bar
+              </span>
+
+              <h5 class="card-title">
+                Modelo Bar 02
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item bar mb-4">
+
+          <article class="chair-card">
+
+            <div class="img-wrapper">
+
+              <img src="img/bar/silla para bar3.jpg" alt="Silla Bar 03" class="gallery-img">
+
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/bar/silla para bar3.jpg">
+
+                  <a href="img/bar/silla para bar3.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Bar
+              </span>
+
+              <h5 class="card-title">
+                Modelo Bar 03
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item bar mb-4">
+
+          <article class="chair-card">
+
+            <div class="img-wrapper">
+
+              <img src="img/bar/silla para bar4.jpg" alt="Silla Bar 04" class="gallery-img">
+
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/bar/silla para bar4.jpg">
+
+                  <a href="img/bar/silla para bar4.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Bar
+              </span>
+
+              <h5 class="card-title">
+                Modelo Bar 04
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+
+        <!-- =========================
+      RESTAURANTE
+      ========================= -->
+
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item restaurante mb-4">
+
+          <article class="chair-card">
+
+            <div class="img-wrapper">
+
+              <img src="img/restaurante/silla paraRestaurante-Lounge3.jpg" alt="Silla Restaurante" class="gallery-img">
+
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/restaurante/silla paraRestaurante-Lounge3.jpg">
+
+                  <a href="img/restaurante/silla paraRestaurante-Lounge3.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Restaurante
+              </span>
+
+              <h5 class="card-title">
+                Modelo Restaurante 01
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+
+        <!-- SIGUES DUPLICANDO -->
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item restaurante mb-4">
+
+          <article class="chair-card">
+
+            <div class="img-wrapper">
+
+              <img src="img/restaurante/silla paraRestaurante-Lounge4.jpg" alt="Silla Restaurante" class="gallery-img">
+
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/restaurante/silla paraRestaurante-Lounge4.jpg">
+
+                  <a href="img/restaurante/silla paraRestaurante-Lounge4.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Restaurante
+              </span>
+
+              <h5 class="card-title">
+                Modelo Restaurante 02
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item restaurante mb-4">
+
+          <article class="chair-card">
+
+            <div class="img-wrapper">
+
+              <img src="img/restaurante/silla paraRestaurante-Lounge5.jpg" alt="Silla Restaurante" class="gallery-img">
+
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/restaurante/silla paraRestaurante-Lounge5.jpg">
+
+                  <a href="img/restaurante/silla paraRestaurante-Lounge5.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Restaurante
+              </span>
+
+              <h5 class="card-title">
+                Modelo Restaurante 03
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item restaurante mb-4">
+
+          <article class="chair-card">
+
+            <div class="img-wrapper">
+
+              <img src="img/restaurante/silla paraRestaurante-Lounge7.jpg" alt="Silla Restaurante" class="gallery-img">
+
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/restaurante/silla paraRestaurante-Lounge7.jpg">
+
+                  <a href="img/restaurante/silla paraRestaurante-Lounge7.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Restaurante
+              </span>
+
+              <h5 class="card-title">
+                Modelo Restaurante 04
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+        <!-- oficina -->
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item oficina mb-4">
+
+          <article class="chair-card">
+
+            <!-- IMAGEN -->
+            <div class="img-wrapper">
+
+              <img src="img/pexels-mintworkspace-28706296.jpg" alt="Silla Oficina 01" class="gallery-img">
+
+              <!-- OVERLAY -->
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/pexels-mintworkspace-28706296.jpg">
+
+                  <a href="img/pexels-mintworkspace-28706296.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <!-- CONTENIDO -->
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Oficina
+              </span>
+
+              <h5 class="card-title">
+                Modelo Oficina 01
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+        <!-- escolar -->
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item escolar mb-4">
+
+          <article class="chair-card">
+
+            <!-- IMAGEN -->
+            <div class="img-wrapper">
+
+              <img src="img/escolar/silla para escolar1.jpg" alt="Silla Escolar 01" class="gallery-img">
+
+              <!-- OVERLAY -->
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/escolar/silla para escolar1.jpg">
+
+                  <a href="img/escolar/silla para escolar1.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <!-- CONTENIDO -->
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Escolar
+              </span>
+
+              <h5 class="card-title">
+                Modelo Escolar 01
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item escolar mb-4">
+
+          <article class="chair-card">
+
+            <!-- IMAGEN -->
+            <div class="img-wrapper">
+
+              <img src="img/escolar/silla para escolar2.jpg" alt="Silla Escolar 01" class="gallery-img">
+
+              <!-- OVERLAY -->
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/escolar/silla para escolar2.jpg">
+
+                  <a href="img/escolar/silla para escolar2.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <!-- CONTENIDO -->
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Escolar
+              </span>
+
+              <h5 class="card-title">
+                Modelo Escolar 02
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item escolar mb-4">
+
+          <article class="chair-card">
+
+            <!-- IMAGEN -->
+            <div class="img-wrapper">
+
+              <img src="img/escolar/silla para escolar3.jpg" alt="Silla Escolar 01" class="gallery-img">
+
+              <!-- OVERLAY -->
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/escolar/silla para escolar3.jpg">
+
+                  <a href="img/escolar/silla para escolar3.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <!-- CONTENIDO -->
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Escolar
+              </span>
+
+              <h5 class="card-title">
+                Modelo Escolar 03
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 gallery-item escolar mb-4">
+
+          <article class="chair-card">
+
+            <!-- IMAGEN -->
+            <div class="img-wrapper">
+
+              <img src="img/escolar/silla para escolar4.jpg" alt="Silla Escolar 01" class="gallery-img">
+
+              <!-- OVERLAY -->
+              <div class="overlay">
+
+                <button class="view-btn" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                  data-img="img/escolar/silla para escolar4.jpg">
+
+                  <a href="img/escolar/silla para escolar4.jpg" target="_blank">Ver Imagen</a>
+
+                </button>
+
+              </div>
+
+            </div>
+
+            <!-- CONTENIDO -->
+            <div class="card-content">
+
+              <span class="badge-cat">
+                Escolar
+              </span>
+
+              <h5 class="card-title">
+                Modelo Escolar 04
+              </h5>
+
+            </div>
+
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+MODAL
+========================= -->
+
+  <div class="modal fade" id="galleryModal" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+
+      <div class="modal-content bg-transparent border-0">
+
+        <button type="button" class="btn-close btn-close-white ms-auto mb-2" data-bs-dismiss="modal">
+        </button>
+
+        <img src="" id="modalImage" class="img-fluid rounded-4">
+
+      </div>
+
+    </div>
+
+  </div>
+
+  </section>
+
+
+
+
+  <!--FORMULARIO-->
+  <section class="container py-5" id="contacto">
+    <h3>Contacto</h3>
+    <form>
+      <input class="form-control mb-3" placeholder="Nombre">
+      <input class="form-control mb-3" placeholder="Correo">
+      <textarea class="form-control mb-3" placeholder="Mensaje"></textarea>
+      <button class="btn btn-primary">Enviar</button>
+    </form>
+  </section>
+
+  <!--FOOTER-->
+  <footer class="footer-section">
+
+    <div class="container">
+
+      <div class="row align-items-center gy-4">
+
+        <!-- LOGO / EMPRESA -->
+        <div class="col-lg-6">
+
+          <div class="footer-brand">
+
+            <h3 class="footer-logo">
+              TECH COMPANY
+            </h3>
+
+            <p class="footer-text">
+              Exclusividad en sillas y muebles para toda ocasión.
+              Diseño, calidad y confort para hogares, oficinas,
+              restaurantes y espacios comerciales.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- ENLACES -->
+        <div class="col-lg-3">
+
+          <h5 class="footer-title">
+            Navegación
+          </h5>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="index.html">
+                Inicio
+              </a>
+            </li>
+
+            <li>
+              <a href="quienesSomos.html">
+                Quiénes Somos
+              </a>git
+            </li>
+
+            <li>
+              <a href="galeria.html">
+                Galería
+              </a>
+            </li>
+
+            <li>
+              <a href="#contacto">
+                Contacto
+              </a>
+            </li>
+          </ul>
+
+        </div>
+
+        <!-- CONTACTO -->
+        <div class="col-lg-3">
+
+          <h5 class="footer-title">
+            Contacto
+          </h5>
+
+          <ul class="footer-contact">
+
+            <li>
+              Lima - Perú
+            </li>
+
+            <li>
+              +51 999 999 999
+            </li>
+
+            <li>
+              ✉ ventas@techcompany.com
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+      <!-- LINEA -->
+      <div class="footer-bottom">
+
+        <p>
+          © 2026 TECH COMPANY · Todos los derechos reservados
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- BOTON WHATSAPP -->
+    <a href="https://wa.me/51999999999" target="_blank" class="whatsapp-btn">
+
+      <span>
+        💬
+      </span>
+
+    </a>
+
+  </footer>
+
+  <script>
+    let count = 0;
+    function addToCart() { count++; document.getElementById('cartCount').innerText = count; }
+  </script>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script>
+
+    // =========================
+    // FILTROS
+    // =========================
+
+    const filterButtons =
+      document.querySelectorAll('.filter-btn');
+
+    const galleryItems =
+      document.querySelectorAll('.gallery-item');
+
+    filterButtons.forEach(button => {
+
+      button.addEventListener('click', () => {
+
+        // BOTON ACTIVO
+        filterButtons.forEach(btn =>
+          btn.classList.remove('active')
+        );
+
+        button.classList.add('active');
+
+        const filter =
+          button.dataset.filter;
+
+        galleryItems.forEach(item => {
+
+          if (
+            filter === 'todos' ||
+            item.classList.contains(filter)
+          ) {
+
+            item.style.display = 'block';
+
+          } else {
+
+            item.style.display = 'none';
+
+          }
+
+        });
+
+      });
+
+    });
+
+    // =========================
+    // MODAL
+    // =========================
+
+    const modalImage =
+      document.getElementById('modalImage');
+
+    const viewButtons =
+      document.querySelectorAll('.view-btn');
+
+    viewButtons.forEach(button => {
+
+      button.addEventListener('click', () => {
+
+        const image =
+          button.dataset.img;
+
+        modalImage.src = image;
+
+      });
+
+    });
+
+  </script>
+
+</body>
+
+</html>

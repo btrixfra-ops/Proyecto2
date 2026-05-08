@@ -12,21 +12,6 @@
 
 <body>
 
-  <!--<nav class="navbar navbar-expand-lg navbar-light bg-white">
-<a class="navbar-brand" href="#">MUEBLES PRO </a>
-<button class="navbar-toggler" data-toggle="collapse" data-target="#menu">
-<span class="navbar-toggler-icon"></span>
-</button>
-<div class="collapse navbar-collapse" id="menu">
-<ul class="navbar-nav ml-auto">
-<li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
-<li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
-<li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
-</ul>
-</div>
-</nav>-->
-  <!--menu-->
-
   <!-- HEADER -->
   <header class="header-section">
     <div class="container">
@@ -48,10 +33,10 @@
 
         <div class="collapse navbar-collapse justify-content-end" id="navbarMenu">
           <ul class="navbar-nav gap-3">
-            <li class="nav-item"><a class="nav-link" href="#">INICIO</a></li>
-            <li class="nav-item"><a class="nav-link" href="#">QUIÉNES SOMOS</a></li>
-            <li class="nav-item"><a class="nav-link" href="#">NUESTROS PRODUCTOS</a></li>
-            <li class="nav-item"><a class="nav-link" href="#">CONTÁCTANOS</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+            <li class="nav-item"><a class="nav-link" href="quienesSomos.html">QUIÉNES SOMOS</a></li>
+            <li class="nav-item"><a class="nav-link" href="categoria.html">NUESTROS PRODUCTOS</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">CONTÁCTANOS</a></li>
           </ul>
         </div>
       </nav>
@@ -118,16 +103,16 @@
     <h3 class="mb-4">Categorías</h3>
     <div class="row text-center">
       <div class="col-md-3 mb-4">
-        <div class="category-card">Oficina</div>
+        <div class="category-card"><a class="nav-link" href="categoria.html" target="_blank">Oficina</a></div>
       </div>
       <div class="col-md-3">
-        <div class="category-card">Escolar</div>
+        <div class="category-card"><a class="nav-link" href="categoria.html" target="_blank">Escolar</a></div>
       </div>
       <div class="col-md-3 mb-4">
-        <div class="category-card">Restaurante</div>
+        <div class="category-card"><a class="nav-link" href="categoria.html" target="_blank">Restaurante</a></div>
       </div>
       <div class="col-md-3 mb-4">
-        <div class="category-card">Bar</div>
+        <div class="category-card"><a class="nav-link" href="categoria.html" target="_blank">Bar</a></div>
       </div>
     </div>
   </section>
@@ -138,7 +123,7 @@
 
     <div class="row g-4">
 
-      <div class="col-12 col-sm-6 col-lg-4">
+      <div class="col-sm-12 col-md-6 col-lg-4">
         <div class="product-card animate__animated animate__fadeInUp">
 
           <div class="img-container">
@@ -158,7 +143,7 @@
       </div>
 
 
-      <div class="col-12 col-sm-6 col-lg-4">
+      <div class="col-sm-12 col-md-6 col-lg-4">
         <div class="product-card animate__animated animate__fadeInUp">
 
           <div class="img-container">
@@ -178,7 +163,7 @@
       </div>
 
 
-      <div class="col-12 col-sm-6 col-lg-4">
+      <div class="col-sm-12 col-md-6 col-lg-4">
         <div class="product-card animate__animated animate__fadeInUp">
 
           <div class="img-container">
@@ -203,7 +188,7 @@
   <section class="container py-5">
     <h3>Descargar Catálogo</h3>
     <p>Puedes descargar nuestro catálogo completo en PDF:</p>
-    <a href="#" class="btn btn-primary">Descargar catálogo</a>
+    <a href="./docs/CATALOGO.pdf" class="btn btn-primary" target="_blank">Descargar catálogo</a>
   </section>
 
 
@@ -219,13 +204,115 @@
   </section>
 
   <!--FOOTER-->
-  <footer>
+  <footer class="footer-section">
+
     <div class="container">
-      <p>© 2026 TECH COMPANY - EXCLUSIVIDAD EN SILLAS Y MUEBLES PARA TODA OCASIÓN</p>
+
+      <div class="row align-items-center gy-4">
+
+        <!-- LOGO / EMPRESA -->
+        <div class="col-lg-6">
+
+          <div class="footer-brand">
+
+            <h3 class="footer-logo">
+              TECH COMPANY
+            </h3>
+
+            <p class="footer-text">
+              Exclusividad en sillas y muebles para toda ocasión.
+              Diseño, calidad y confort para hogares, oficinas,
+              restaurantes y espacios comerciales.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- ENLACES -->
+        <div class="col-lg-3">
+
+          <h5 class="footer-title">
+            Navegación
+          </h5>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="index.html">
+                Inicio
+              </a>
+            </li>
+
+            <li>
+              <a href="productos.html">
+                Productos
+              </a>
+            </li>
+
+            <li>
+              <a href="galeria.html">
+                Galería
+              </a>
+            </li>
+
+            <li>
+              <a href="#contacto">
+                Contacto
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <!-- CONTACTO -->
+        <div class="col-lg-3">
+
+          <h5 class="footer-title">
+            Contacto
+          </h5>
+
+          <ul class="footer-contact">
+
+            <li>
+              Lima - Perú
+            </li>
+
+            <li>
+              +51 999 999 999
+            </li>
+
+            <li>
+              ✉ ventas@techcompany.com
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+      <!-- LINEA -->
+      <div class="footer-bottom">
+
+        <p>
+          © 2026 TECH COMPANY · Todos los derechos reservados
+        </p>
+
+      </div>
+
     </div>
-    <div><a href="https://wa.me/51999999999" target="_blank" class="whatsapp">
+
+    <!-- BOTON WHATSAPP -->
+    <a href="https://wa.me/51999999999" target="_blank" class="whatsapp-btn">
+
+      <span>
         💬
-      </a></div>
+      </span>
+
+    </a>
+
   </footer>
 
   <script>

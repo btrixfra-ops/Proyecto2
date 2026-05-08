@@ -1,0 +1,255 @@
+/* =========================
+VARIABLES
+========================= */
+
+$primary: #111827;
+$secondary: #6b7280;
+$light: #f8fafc;
+$white: #ffffff;
+$shadow: rgba(0, 0, 0, .08);
+
+/* =========================
+GALERIA
+========================= */
+
+.gallery-section {
+    background: $light;
+}
+
+/* TITULOS */
+
+.gallery-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    color: $primary;
+}
+
+.gallery-subtitle {
+    color: $secondary;
+}
+
+/* =========================
+FILTROS
+========================= */
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.filter-btn {
+
+    border: none;
+
+    padding: 12px 24px;
+
+    border-radius: 50px;
+
+    background: $white;
+
+    font-weight: 600;
+
+    transition: .3s ease;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, .05);
+
+    &:hover {
+        background: $primary;
+        color: $white;
+        transform: translateY(-3px);
+    }
+
+    &.active {
+        background: $primary;
+        color: $white;
+    }
+
+}
+
+/* =========================
+CARDS
+========================= */
+
+.chair-card {
+
+    background: $white;
+
+    border-radius: 24px;
+
+    overflow: hidden;
+
+    height: 100%;
+
+    position: relative;
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease;
+
+    box-shadow:
+        0 10px 30px $shadow;
+
+    &:hover {
+
+        transform: translateY(-8px);
+
+        box-shadow:
+            0 20px 45px rgba(0, 0, 0, .12);
+
+        .gallery-img {
+            transform: scale(1.08);
+        }
+
+        .overlay {
+            opacity: 1;
+        }
+
+    }
+
+}
+
+/* IMAGEN */
+
+.img-wrapper {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 300px;
+
+    overflow: hidden;
+
+    background: #d1d5db;
+
+}
+
+.gallery-img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .7s ease;
+
+}
+
+/* OVERLAY */
+
+.overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(to top,
+            rgba(0, 0, 0, .65),
+            rgba(0, 0, 0, .15));
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+
+    transition: .4s ease;
+
+}
+
+/* BOTON */
+
+.view-btn {
+
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 50px;
+
+    background: white;
+
+    font-weight: 600;
+
+    transition: .3s ease;
+
+    &:hover {
+        transform: scale(1.05);
+    }
+
+}
+
+/* CONTENIDO */
+
+.card-content {
+    padding: 1.3rem;
+}
+
+.badge-cat {
+
+    display: inline-block;
+
+    margin-bottom: .8rem;
+
+    padding: 6px 14px;
+
+    border-radius: 50px;
+
+    background: #eef2ff;
+
+    color: #4338ca;
+
+    font-size: .75rem;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+}
+
+.card-title {
+
+    margin: 0;
+
+    font-size: 1rem;
+
+    font-weight: 700;
+
+    color: $primary;
+
+}
+
+/* =========================
+MODAL
+========================= */
+
+#modalImage {
+
+    width: 100%;
+
+    max-height: 85vh;
+
+    object-fit: contain;
+
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:768px) {
+
+    .img-wrapper {
+        height: 240px;
+    }
+
+    .filter-btn {
+        width: 100%;
+    }
+
+}
